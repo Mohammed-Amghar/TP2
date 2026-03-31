@@ -4,9 +4,9 @@ import Partie2.Banque;
 public class TestBanque {
     public static void main(String[] args) {
         Banque banque = new Banque("MaBanque");
-        CompteBancaire c1 = new CompteBancaire("Ali", 1000, 500);
-        CompteBancaire c2 = new CompteBancaire("Sara", 2000, 300);
-        CompteBancaire c3 = new CompteBancaire("Omar", 1500, 200);
+        CompteBancaire c1 = new CompteBancaire("brahim", 1000, 500);
+        CompteBancaire c2 = new CompteBancaire("mohammed", 2000, 300);
+        CompteBancaire c3 = new CompteBancaire("ayoub", 1500, 200);
         banque.ajouterCompte(c1);
         banque.ajouterCompte(c2);
         banque.ajouterCompte(c3);
